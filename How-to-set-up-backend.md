@@ -13,3 +13,11 @@ sudo pacman -S redis
 sudo systemctl start redis
 sudo systemctl enable redis
 ```
+### Check the status to make sure Redis is running:
+```bash
+sudo systemctl status redis
+```
+## Step 4:  Install Celery and Redis Dependencies
+```bash
+pip install celery redis
+```
