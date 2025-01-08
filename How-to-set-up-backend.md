@@ -3,7 +3,13 @@
 ```bash
  pip install django
 ```
-## Step 2: Install the Redis module
+## Step 2: Install Redis
+### First, install Redis from the official Arch Linux repositories
 ```bash
-pip instal redis
+sudo pacman -S redis
+```
+## Step 3: Start and Enable Redis Service
+```bash
+sudo systemctl start redis
+sudo systemctl enable redis
 ```
