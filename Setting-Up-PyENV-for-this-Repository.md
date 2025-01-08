@@ -36,7 +36,7 @@ pyenv --version
 For this project, we are using Python 3.12.7
 
 ```bash
-pyenv install python3.12.7
+pyenv install 3.12.7
 ```
 
 ## Step 3: Setup virtual environment
