@@ -3,3 +3,7 @@
 ```bash
  pip install django
 ```
+## Step 2: Install the Redis module
+```bash
+pip instal redis
+```
