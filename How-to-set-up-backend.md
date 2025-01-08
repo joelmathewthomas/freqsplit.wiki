@@ -1,2 +1,2 @@
-install the django 
+ 1. ## Install the Django
 `pip install django`
