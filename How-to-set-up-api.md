@@ -1,4 +1,4 @@
-## # Setting up backend
+## # Setting up api
 ## Step 1: Install the django module
 ```bash
  pip install django
@@ -27,7 +27,7 @@ export DJANGO_SETTINGS_MODULE=backend.settings
 ```
 ## Step 5: Export separation module 
 ```bash
-export PYTHONPATH="/home/karthikeyan/code/MainProject/freq-split-enhance:$PYTHONPATH"
+export PYTHONPATH="/home/$USER/code/MainProject/freq-split-enhance:$PYTHONPATH"
 ```
 ## Step 6: Start celery in separate terminal
 ```bash
