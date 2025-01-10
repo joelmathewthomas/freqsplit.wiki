@@ -1,13 +1,23 @@
 ## # Setting up backend
-## Step 1: Install the django module
+## Step 1: Install the dependencies for the backend : django, celery, redis
 ```bash
- pip install django
+ pip install -r requirements.txt
 ```
 ## Step 2: Install Redis
-### First, install Redis from the official Arch Linux repositories
+### Arch Linux
 ```bash
 sudo pacman -S redis
 ```
+### Ubuntu
+```bash
+sudo apt-get install lsb-release curl gpg
+curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
+sudo chmod 644 /usr/share/keyrings/redis-archive-keyring.gpg
+echo "deb [signed-by=/usr/share/keyrings/redis-archive-keyring.gpg] https://packages.redis.io/deb $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/redis.list
+sudo apt-get update
+sudo apt-get install redis
+```
+
 ## Step 3: Start and Enable Redis Service
 ```bash
 sudo systemctl start redis
@@ -17,19 +27,12 @@ sudo systemctl enable redis
 ```bash
 sudo systemctl status redis
 ```
-## Step 4:  Install Celery and Redis Dependencies
+## Step 4: Navigate to django backend project directory
 ```bash
-pip install celery redis
+cd api/
 ```
-## Step 4: Export django setting module 
-```bash
-export DJANGO_SETTINGS_MODULE=backend.settings                                       
-```
-## Step 5: Export separation module 
-```bash
-export PYTHONPATH="/home/$USER/code/MainProject/freq-split-enhance:$PYTHONPATH"
-```
-## Step 6: Start celery in separate terminal
+
+## Step 5: Start celery
 ```bash
 celery -A celery_app worker --loglevel=info  
 ```
