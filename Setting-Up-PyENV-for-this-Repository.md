@@ -44,7 +44,6 @@ pyenv install 3.12.7
 Navigate to the project directory.
 
 ```bash
-chmod +x ./scripts/setup_env.sh
 ./scripts/setup_env.sh
 ```
 
