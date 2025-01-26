@@ -47,5 +47,11 @@ Navigate to the project directory. And the run the script `setup_env.sh` to auto
 ./scripts/setup_env.sh
 ```
 
+## Step 4: Activate virtual environment
+
+```bash
+source scripts/activate.sh
+```
+
 
 
