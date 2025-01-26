@@ -1,3 +1,5 @@
+### This guide assumes that, you have already completed the steps in the guide [Setting Up PyENV for this Repository](https://github.com/joelmathewthomas/freq-split-enhance/wiki/Setting-Up-PyENV-for-this-Repository). If not, do it before continuing.
+
 ## Step 1: Install the dependencies for the api : django, celery, redis
 ```bash
  pip install -r requirements.txt
