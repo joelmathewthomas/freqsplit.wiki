@@ -1,4 +1,4 @@
-## # Setting up django backend
+### Setting up django backend
 ## Step 1: Install the dependencies for the api : django, celery, redis
 ```bash
  pip install -r requirements.txt
