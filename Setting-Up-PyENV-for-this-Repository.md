@@ -54,6 +54,7 @@ Make sure the python version used for the venv, is the required one.
 ```bash
 python --version
 ```
+Clone the repository and change the directory to it.
 Install freqsplit
 ```bash
 pip install -e .
