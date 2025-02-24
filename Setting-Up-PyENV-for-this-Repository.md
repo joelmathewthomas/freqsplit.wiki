@@ -41,16 +41,23 @@ pyenv install 3.12.7
 
 ## Step 3: Setup virtual environments
 
-Navigate to the project directory. And the run the script `setup_env.sh` to automatically create necessary virtual environments and install required dependencies
+Navigate to the project directory, and create a virtual environment. It is not necessary to set the local python version for the directory with pyenv, as the repository already includes the file for that.
 
 ```bash
-./scripts/setup_env.sh
+python -m venv venv
+source venv/bin/activate
 ```
 
-## Step 4: Activate virtual environment
+## Step 4: Install dependencies
+Make sure the python version used for the venv, is the required one.
 
 ```bash
-source scripts/activate.sh
+python --version
+```
+Install dependencies
+
+```bash
+pip install -r requirements.txt
 ```
 
 
