@@ -54,6 +54,11 @@ Make sure the python version used for the venv, is the required one.
 ```bash
 python --version
 ```
+Install freqsplit
+```bash
+pip install -e .
+```
+
 Install dependencies
 
 ```bash
