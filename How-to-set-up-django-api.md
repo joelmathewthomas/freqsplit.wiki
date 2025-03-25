@@ -35,7 +35,7 @@ cd api/
 
 ## Step 5: Start celery
 ```bash
-celery -A celery_app worker --loglevel=info  
+celery -A backend worker --loglevel=info  
 ```
 
 ## Step 6: Start daphne from the same venv
